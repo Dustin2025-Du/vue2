@@ -1,0 +1,22 @@
+{
+  "name": "vue2-antd-demo",
+  "version": "1.0.0",
+  "description": "Vue 2.6 + Ant Design Vue project",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "ant-design-vue": "^1.7.8",
+    "core-js": "^3.8.3",
+    "vue": "^2.6.14"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "less": "^4.1.0",
+    "less-loader": "^10.2.0",
+    "vue-template-compiler": "^2.6.14"
+  }
+}
